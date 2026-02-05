@@ -28,7 +28,7 @@ def main():
     df = df[~df["job"].str.contains("insurance", case=False)]
 
     # 4. print shape and save cleaned data
-    print(df.shape)
+    print(df.shape) # print output shape for Task 3
     df.to_csv(output, index=False)
 
 if __name__ == "__main__":
